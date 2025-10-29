@@ -1,0 +1,95 @@
+
+body {
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.2); /* Blanco con transparencia */
+  backdrop-filter: blur(10px); /* Efecto de vidrio borroso */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  width: 100%;
+  max-width: 600px;
+  transition: transform 0.3s ease;
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    background: none;
+    border-bottom: none;
+    margin-bottom: 20px;
+}
+
+.card-header h1 {
+    font-weight: 700;
+    color: #007bff;
+    font-size: 1.8rem;
+}
+
+label {
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+textarea, input[type="text"] {
+    width: 100%;
+    border: 2px solid #007bff;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea:focus, input:focus {
+    border-color: #00c6ff;
+    box-shadow: 0 0 5px rgba(0,198,255,0.5);
+}
+
+#resultado {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #333;
+    text-align: center;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 10px 5px 0;
+    transition: all 0.3s ease;
+}
+
+#btnBuscar {
+    background-color: #007bff;
+}
+
+#btnLimpiar {
+    background-color: #6c757d;
+}
+
+#btnCambiar {
+    background-color: #20cf29;
+}
+
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
