@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="imagen/png" href="public/img/esfera.ico">
+    <title>Buscador</title>
+</head>
+<body>
+    <div class="card text-center">
+        <div class="card-header">
+            <h1>Buscador de Palabras</h1>
+            </div>
+
+            <label for="bloqueTexto">Escribe una frase o texto:</label>
+            <textarea id="bloqueTexto" rows="4" placeholder="Ejemplo: El sol brilla en el cielo azul."></textarea>
+
+            <label for="palabra">Palabra a buscar:</label>
+            <input type="text" id="palabra" placeholder="Ejemplo: sol">
+
+            <label for="palabra_new">Palabra nueva:</label>
+            <input type="text" id="palabra_new" placeholder="Ejemplo: luna">
+
+            <div id="resultado"></div>
+
+            <div class="d-flex justify-content-center flex-wrap">
+            <button id="btnBuscar">Buscar coincidencias</button>
+            <button id="btnLimpiar">Limpiar</button>
+            <button id="btnCambiar">Cambiar</button>
+        </div>
+    </div>
+
+    <script src="./bundle.js"></script>
+</body>
+</html>
